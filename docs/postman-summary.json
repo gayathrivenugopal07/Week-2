@@ -1,0 +1,54 @@
+{
+  "collection": "Gayathri V - Week 2 APIs",
+  "stats": {
+    "iterations": {
+      "total": 1,
+      "pending": 0,
+      "failed": 0
+    },
+    "items": {
+      "total": 18,
+      "pending": 0,
+      "failed": 0
+    },
+    "scripts": {
+      "total": 36,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequests": {
+      "total": 18,
+      "pending": 0,
+      "failed": 0
+    },
+    "requests": {
+      "total": 18,
+      "pending": 0,
+      "failed": 0
+    },
+    "tests": {
+      "total": 18,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 24,
+      "pending": 0,
+      "failed": 0
+    },
+    "testScripts": {
+      "total": 18,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequestScripts": {
+      "total": 18,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "failures": 0,
+  "runner": "Newman (Postman collection runner)",
+  "baseUrl": "http://127.0.0.1:3001/api",
+  "note": "Only summary statistics are included; demo tokens and response bodies are omitted."
+}
